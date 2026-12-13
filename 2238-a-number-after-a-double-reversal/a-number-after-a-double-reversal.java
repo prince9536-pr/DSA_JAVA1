@@ -15,9 +15,9 @@ class Solution {
             rev2 = rev2*10 + rem;
             rev1 = rev1/10;
         }
-        if(original!=rev2){
-            return false;
+        if(original==rev2){
+            return true;
         }
-        return true;
+        return false;
     }
 }
