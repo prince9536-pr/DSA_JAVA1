@@ -13,17 +13,17 @@ class Solution {
         ArrayList<Integer> list = new ArrayList<>();
 
         ListNode curr = head;
-        
         while(curr!=null){
             list.add(curr.val);
             curr = curr.next;
         }
+
         Collections.sort(list);
         curr = head;
         int i=0;
 
-        while(curr!=null){
-            curr.val = list.get(i);
+        while(curr!=null ){
+           curr.val =  list.get(i);
             i++;
             curr = curr.next;
         }
